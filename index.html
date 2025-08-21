@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fusion Fest</title>
+  <style>
+    /* Basic Styling */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: #3c1361;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      font-style: italic;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+    }
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 90vh;
+      background: url("2.png") 
+                  no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 1200px;
+      height: 600px;
+    }
+    .hero h2 {
+      font-size: 50px;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 20px;
+    }
+    .hero button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 18px;
+      background: #ff006e;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .hero button:hover {
+      background: #ff4d94;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    
+    .event,.gallery {
+      background: lavenderblush;
+    }
+
+    .event-list {
+        
+      color: #5a189a;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      width: 250px;
+      padding: 20px;
+    }
+
+    .gallery img {
+      width: 250px;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    form {
+      max-width: 400px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    form input, form textarea, form button {
+      padding: 10px;
+      font-size: 16px;
+    }
+    form button {
+      background: #3c1361;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #5a189a;
+    }
+
+    footer {
+      background: #3c1361;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Fusion Fest</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    
+    <h2>Welcome to Fusion Fest</h2>
+    <p>The Ultimate College Festival Experience</p>
+    <button onclick="joinFest()" style="color:white; background-color: #4d0b8f;">Join Now</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" style="background-color:rgb(231, 146, 171)">
+    <h2 style="font-style: bold;color: #630707;font-size: 50px;">About Fusion Fest</h2>
+    <p style="font-style:unset;font-size: 30px;color: #850606c9;" >
+      Fusion Fest is the annual college fest filled with fun, music, dance, tech, and creativity. 
+      It's a platform for friendly competition, entertainment, and fostering a sense of community.
+      These events help you develop teamwork, leadership, and practical skills, enhancing
+      your overall college experience. 
+    </p>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events" class="events">
+    <h2 style="color: #420c79;font-size: 50px;">Our Events</h2>
+    <div class="event-list">
+      <div   class="card" style="background-color: #9f97a7;">
+        <h3>Music Night</h3>
+        <p>Enjoy live music from bands and solo artists</p>
+      </div>
+      <div class="card" style="background-color: #9f97a7;">
+        <h3>Groove Nation</h3>
+        <p>Witness thrilling dance performances and
+          competitions.Categories which are
+          available are solo,duo and group</p>
+      </div>
+      <div class="card" style="background-color: #9f97a7;">
+        <h3>Code Wars</h3>
+        <p>Showcase of innovative projects and
+          hackathons.Individual and team groups
+          with exciting tech stacks</p>
+      </div>
+      <div class="card" style="background-color: #9f97a7;">
+        <h3>Canvas and Creativity</h3> 
+        <p>Deliver your artistic talent through painting,sketch or digital art</p> 
+    </div>
+      <div class="card" style="background-color: #9f97a7;">
+        <h3>Comedy Night</h3> 
+        <p>A night filled with laughter featuring stand-up performances by campus comedians</p> 
+    </div>
+
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery">
+    <h2 style="font-size: 50px;color: #751569;">Gallery</h2>
+    <img src="3.png" alt="Fest Pic 1">
+    <img src="4.png" alt="Fest Pic 2">
+    <img src="5.png" alt="Fest Pic 3">
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2 style="font-size: 50px;color: rgb(38, 104, 158);">Contact Us</h2>
+    <form onsubmit="return sendMessage()">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Fusion Fest | Made with ❤</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function joinFest() {
+      alert("Thanks for showing interest! 🎉 See you at Fusion Fest!");
+    }
+    function sendMessage() {
+      alert("Message sent successfully! ✅");
+      return false; 
+    }
+  </script>
+</body>
+</html>
